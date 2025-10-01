@@ -1,0 +1,7 @@
+
+Summarize the team's 2024 season trends from descriptive statistics:
+- Trends by game minute (0–60), home vs away splits, opponent strength,
+- Draw controls vs possession and goal differential,
+- Turnover patterns in final 10 minutes,
+- Shooting accuracy after long possessions.
+Keep under 180 words and avoid sensitive data.

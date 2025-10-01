@@ -1,0 +1,6 @@
+
+Given an analysis with uncertainty, assign each recommendation a risk tier:
+- Operational (low risk): no personal data, reversible, cheap.
+- Investigatory (medium): requires data collection or small trial.
+- High-stakes (high): staffing changes or policy changes.
+Return JSON with fields: item, tier, rationale.
